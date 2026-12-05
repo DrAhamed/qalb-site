@@ -152,7 +152,7 @@
   .aha-card p{ font-size:14.5px; opacity:.92; }
 
   /* ---- Partners ---- */
-  .partner-row{ display:grid; grid-template-columns:repeat(2,1fr); gap:20px; }
+  .partner-row{ display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; }
   @media (max-width:760px){ .partner-row{grid-template-columns:1fr;} }
   .partner-card{ background:var(--card-bg); border:1px solid var(--line); border-radius:18px; padding:32px 30px; }
   .partner-card .p-tag{ display:inline-block; font-size:12.5px; font-weight:700; letter-spacing:.05em; text-transform:uppercase; color:var(--accent); background:var(--accent-soft); padding:5px 12px; border-radius:999px; margin-bottom:14px; }
@@ -216,7 +216,7 @@
     <div class="pillnav" id="pillnav">
       <a href="#problem">The Problem</a>
       <a href="#product">The Product</a>
-      <a href="#science">AHA Science</a>
+      <a href="#science">The science</a>
       <a href="#partners">Partners</a>
       <a href="#for">Who It's For</a>
     </div>
@@ -231,7 +231,7 @@
     <div class="blob blob-c"></div>
     <p class="eyebrow">Preventive cardiovascular health — built for the GCC's expatriate workforce</p>
     <h1>Know your heart risk before it becomes an emergency.</h1>
-    <p class="lede">Qalb Health turns a five-minute intake into a clinically validated cardiovascular risk score — powered directly by licensed American Heart Association technology — plus the coaching and nudges to actually move it.</p>
+    <p class="lede">Qalb Health turns a short intake into a cardiovascular risk estimate built on the American Heart Association's published PREVENT equations, plus the coaching and nudges to actually move it.</p>
     <div class="actions">
       <a class="cta-btn" href="#contact">Start a pilot</a>
       <a class="cta-btn ghost" href="#product">See the dashboard</a>
@@ -271,7 +271,7 @@
       <div class="section-head">
         <span class="eyebrow-tag">What we built</span>
         <h2>A real risk score, not a wellness-app guess</h2>
-        <p>A short set of clinical inputs runs through validated scoring equations to produce an actual risk percentage — colour-banded so it's instantly readable, with coaching that follows.</p>
+        <p>A short set of health inputs runs through published, peer-reviewed scoring equations to produce an actual 10-year risk percentage — colour-banded so it's instantly readable, with coaching that follows.</p>
       </div>
       <div class="product-grid">
         <div class="device">
@@ -336,21 +336,21 @@
     <div class="wrap">
       <div class="aha-band">
         <div class="blob blob-d"></div>
-        <span class="badge">★ Licensed technology partner</span>
-        <h2>Our risk score runs on the American Heart Association's own PREVENT engine — directly.</h2>
-        <p class="sub">This isn't a re-implementation we built by reading a paper. We've licensed the official AHA PREVENT calculation code and integrated it directly into our platform, so every score a person sees is produced by the same equations the AHA's own authors maintain — now the preferred model under the current ACC/AHA guideline, replacing the older Pooled Cohort Equations.</p>
+        <span class="badge">★ Evidence-based</span>
+        <h2>Our Heart Risk Score is built on the American Heart Association's published PREVENT equations.</h2>
+        <p class="sub">PREVENT is the cardiovascular risk model published by the American Heart Association in 2023. Qalb implements those published equations to give a general 10-year risk estimate. Qalb Health is independent: it is not endorsed by or affiliated with the American Heart Association, and it does not diagnose or treat any condition.</p>
         <div class="aha-grid">
           <div class="aha-card">
-            <h3>Direct code integration</h3>
-            <p>We license and run the AHA's own PREVENT engine — not a hand-built approximation of it.</p>
+            <h3>Published equations</h3>
+            <p>We implement the openly published AHA PREVENT equations. Qalb is not endorsed by or affiliated with the AHA.</p>
           </div>
           <div class="aha-card">
-            <h3>10-year and 30-year risk</h3>
-            <p>ASCVD, heart failure, and total cardiovascular risk — validated across sex, age, and lab-based inputs.</p>
+            <h3>10-year risk, ages 30–79</h3>
+            <p>A general estimate of 10-year cardiovascular risk from your age, sex, blood pressure, cholesterol, diabetes and smoking details.</p>
           </div>
           <div class="aha-card">
-            <h3>Reviewed, not just deployed</h3>
-            <p>A cardiology advisory panel, including NHS-affiliated specialists, reviews how the score is used and explained.</p>
+            <h3>Safe by design</h3>
+            <p>Plain-language, general guidance. Qalb does not diagnose or prescribe, and points you to your own doctor when it matters.</p>
           </div>
         </div>
       </div>
@@ -370,11 +370,6 @@
           <span class="p-tag">Pilot partner</span>
           <h3>DataVoice</h3>
           <p>Our first signed pilot collaboration, bringing Qalb Health's risk scoring and coaching to a live workforce population — validating the model end-to-end, from intake to engagement.</p>
-        </div>
-        <div class="partner-card">
-          <span class="p-tag">Clinical validation</span>
-          <h3>American Heart Association</h3>
-          <p>Licensed integration of the PREVENT risk engine, with the same equations used in clinical practice running directly inside our platform.</p>
         </div>
       </div>
       <div class="more-partners">
@@ -404,7 +399,7 @@
         <div class="aud-card">
           <span class="tag">Individuals</span>
           <h3>Know where you stand</h3>
-          <p>A validated picture of your own cardiovascular risk, with coaching that meets you in your own language.</p>
+          <p>A clear picture of your own cardiovascular risk, with coaching that meets you in your own language.</p>
         </div>
       </div>
     </div>
@@ -431,7 +426,8 @@
     </div>
     <div class="meta">
       Doha, Qatar<br>
-      <a class="email" href="mailto:ahamed@qalbhealth.com">ahamed@qalbhealth.com</a>
+      <a class="email" href="mailto:ahamed@qalbhealth.com">ahamed@qalbhealth.com</a><br>
+      © 2026 Qalb Health. All rights reserved.
     </div>
   </div>
 </footer>
