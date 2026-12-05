@@ -1,0 +1,2 @@
+/app https://app.qalbhealth.com 301
+/app/* https://app.qalbhealth.com 301
